@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Enrollment Form</title>
+</head>
+<body style="background-color:skyblue;">
+    <h1><i>College Enrollment Form</i></h1> 
+    
+    <form action="" method="get">
+        <table border="0" cellpadding="5">
+        <tr>
+            <td><label for="firstName"><i>First Name*</i></label></td>
+            <td><input type="text" id="firstName" name="firstName"  placeholder="Enter First Name"></td>
+        </tr>
+        <tr>
+            <td><label for="MiddleName"><i>Middle Name*</i></label></td>
+            <td><input type="text" id="MiddleName" name="MiddleName" placeholder="Enter Middle Name" required></td>
+        </tr>
+        <tr>
+            <td><label for="LastName"><i>Last Name*</i></label></td>
+            <td><input type="text" id="LastName" name="LastName" placeholder="Enter Last Name" required></td>
+        </tr>
+        <tr>
+            <td><label for="Birthday"><i>Birthday*</i></label></td>
+            <td><input type="date" id="Birthday" name="Birthday" placeholder="Enter Birthday" required></td>
+        </tr>
+        <tr>
+            <td><label for="birthPlace"><i>Birth Place*</i></label></td>
+            <td><input type="text" id="birthPlace" name="birthPlace" placeholder="Enter Birth Place" required></td>
+        </tr> 
+        <tr>
+            <td><label for="Age"><i>Age*</i></label></td>
+            <td><input type="number" id="Age" name="Age" placeholder="Enter Age" required></td>
+        </tr> 
+        <tr>
+            <td><label for="Year"><i>Year Level*</i></label></td>
+            <td><select id="Year" name="Year" required>
+                <option value="">Select Year Level</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Course"><i>Course*</i></label></td>
+            <td><select id="Course" name="Course" required>
+                <option value="">Select Course</option>
+                <option value="ACT">ACT (Associate in Computer Technology)</option>
+                <option value="BSOA">BSOA (Business Office Administration)</option>
+                <option value="ENTREP">ENTREP (Entrepreneurship)</option>
+                <option value="CT">CT (Computer Technology)</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Citizenship"><i>Citizenship*</i></label></td>
+            <td><select id="Citizenship" name="Citizenship" required>
+                <option value="">Select Citizenship</option>
+                <option value="Filipino">Filipino</option>
+                <option value="American">American</option>
+                <option value="Canadian">Canadian</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Sex"><i>Sex*</i></label></td>
+            <td><label for="male">Male</label><input type="radio" id="male" name="Sex" value="Male" required>
+            <label for="female">Female</label><input type="radio" id="female" name="Sex" value="Female" required></td>
+        </tr>
+        <tr>
+            <td><label for="CivilStatus"><i>Civil Status*</i></label></td>
+            <td><select id="CivilStatus" name="CivilStatus" required>
+                <option value="">Select Civil Status</option>
+                <option value="Single">Single</option>
+                <option value="Married">Married</option>
+                <option value="WALANG PAKE SA MUNDO">WALANG PAKE SA MUNDO</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label for="Region"><i>Region*</i></label></td>
+            <td><input type="text" id="Region" name="Region" placeholder="Enter Region" required></td>
+        </tr>
+        <tr>
+            <td><label for="Province"><i>Province*</i></label></td>
+            <td><input type="text" id="Province" name="Province" placeholder="Enter Province" required></td>
+        </tr>
+        <tr>
+            <td><label for="City"><i>City*</i></label></td>
+            <td><input type="text" id="City" name="City" placeholder="Enter City" required></td>
+        </tr>
+        <tr>
+            <td><label for="Barangay"><i>Barangay*</i></label></td>
+            <td><input type="text" id="Barangay" name="Barangay" placeholder="Enter Barangay" required></td>
+        </tr>
+        <tr>
+            <td><label for="HouseNumber"><i>House No./Street*</i></label></td>
+            <td><input type="text" id="HouseNumber" name="HouseNumber" placeholder="Enter NO./Street" required></td>
+        </tr>
+        <tr>
+            <td><label for="ContactNumber"><i>Contact Number*</i></label></td>
+            <td><input type="text" id="ContactNumber" name="ContactNumber" placeholder="Enter Contact Number" required></td>
+        </tr>
+        <tr>
+            <td><label for="Credentials">Credentials Submitted*</label><br><br><br><br><br><br><br><br><br><br><br></td>
+            <td><input type="checkbox" id="Form-138(High School Card)" name="Credentials" value="Form-138 (High School Card)" required><label for="Form-138(High School Card)">Form 138 (High School Card)</label> <br>
+            <input type="checkbox" id="Form-137" name="Credentials" value="Form 137" required><label for="Form-137">Form 137</label><br>
+            <input type="checkbox" id="BirthCertificate" name="Credentials" value="Birth Certificate" required><label for="BirthCertificate">Birth Certificate</label><br>
+            <input type="checkbox" id="GoodMoralCertificate" name="Credentials" value="Good Moral Certificate" required><label for="GoodMoralCertificate">Good Moral Certificate</label><br>
+            <input type="checkbox" id="CertificateofTransferCredentials" name="Credentials" value="Certificate of Transfer Credentials" required><label for="CertificateofTransferCredentials">Certificate of Transfer Credentials</label><br>
+            <input type="checkbox" id="TranscriptofRecord" name="Credentials" value="Transcript of Record" required><label for="TranscriptofRecord">Transcript of Record</label><br>
+            <input type="checkbox" id="SummerPermit/PermittoCrossEnroll" name="Credentials" value="Summer Permit / Permit to Cross Enroll" required><label for="SummerPermit/PermittoCrossEnroll">Summer Permit / Permit to Cross Enroll</label><br>
+            <input type="checkbox" id="Picture" name="Credentials" value="Picture" required><label for="Picture">Picture</label><br>
+            <input type="checkbox" id="PSA/NSO" name="Credentials" value="PSA/NSO" required><label for="PSA/NSO">PSA/NSO</label><br>
+            <input type="button" value="Submit Enrollment Form">
+            <input type="button" value="Clear"></td>
+        </tr>
+    </table>
+    </form>
+    
+</body>
+</html>
